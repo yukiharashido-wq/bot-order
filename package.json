@@ -1,0 +1,19 @@
+{
+  "name": "bot-order",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord order bot (ESM)",
+  "main": "bot.mjs",
+  "scripts": {
+    "start": "Node bot.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.23.2",
+    "dotenv": "^16.6.1",
+    "googleapis": "^164.1.0"
+  }
+}

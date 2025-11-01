@@ -1,0 +1,191 @@
+[
+  {
+    "code": "L23",
+    "name": "Khoa",
+    "ccid": "8719",
+    "weaponType": "Sungs luc",
+    "weaponName": "Pit ton",
+    "status": "Đã giao",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T10:37:54.410Z"
+  },
+  {
+    "code": "F11",
+    "name": "DuyManhh",
+    "ccid": "9136",
+    "weaponType": "Súng Hạng Nặng",
+    "weaponName": "6 Nòng Siêu To",
+    "status": "Đã hủy",
+    "userId": "767643653001969694",
+    "createdAt": "2025-10-20T10:50:17.450Z"
+  },
+  {
+    "code": "L77",
+    "name": "Diễm Gay",
+    "ccid": "4997",
+    "weaponType": "Piton",
+    "weaponName": "Diễm Gay",
+    "status": "Đã hủy",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T10:50:36.672Z"
+  },
+  {
+    "code": "D64",
+    "name": "khoa",
+    "ccid": "3213",
+    "items": {
+      "guns": [],
+      "melee": [
+        "Katana"
+      ],
+      "defense": []
+    },
+    "status": "Đã gửi",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T14:22:04.943Z"
+  },
+  {
+    "code": "B32",
+    "name": "Khoa",
+    "ccid": "3232",
+    "itemsQty": {
+      "Katana": 1
+    },
+    "status": "Đã hủy",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T14:36:43.452Z"
+  },
+  {
+    "code": "S62",
+    "name": "Khoa",
+    "ccid": "8971",
+    "itemsQty": {
+      "Katana": 2
+    },
+    "status": "Đã hủy",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T14:42:19.397Z"
+  },
+  {
+    "code": "D30",
+    "name": "khoa",
+    "ccid": "3233",
+    "itemsQty": {
+      "Katana": 1
+    },
+    "status": "Đã gửi",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T15:11:39.032Z"
+  },
+  {
+    "code": "I86",
+    "name": "Thái Bảo đẹp trai",
+    "ccid": "2802",
+    "itemsQty": {
+      "Piston": 1,
+      "Katana": 1,
+      "Giáp": 1
+    },
+    "status": "Đã giao",
+    "userId": "954910193622343720",
+    "createdAt": "2025-10-20T15:19:59.104Z",
+    "stockDeducted": true
+  },
+  {
+    "code": "G40",
+    "name": "Diem",
+    "ccid": "4997",
+    "itemsQty": {
+      "Piston": 1
+    },
+    "itemsCat": {
+      "Piston": "Súng"
+    },
+    "stockDeducted": true,
+    "status": "Đã giao",
+    "userId": "402431178029924352",
+    "createdAt": "2025-10-20T16:56:51.639Z"
+  },
+  {
+    "code": "Q48",
+    "name": "Diem",
+    "ccid": "1",
+    "itemsQty": {
+      "Katana": 5
+    },
+    "itemsCat": {
+      "Katana": "Cận Chiến"
+    },
+    "stockDeducted": true,
+    "status": "Đã giao",
+    "userId": "402431178029924352",
+    "createdAt": "2025-10-20T17:53:09.729Z"
+  },
+  {
+    "code": "G96",
+    "requesterTag": "n.wzk27",
+    "itemsQty": {
+      "Pistol": 5
+    },
+    "itemsCat": {
+      "Pistol": "Súng"
+    },
+    "stockDeducted": false,
+    "status": "Đã hủy",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T18:31:09.260Z"
+  },
+  {
+    "code": "S92",
+    "requesterTag": "n.wzk27",
+    "itemsQty": {
+      "Pistol": 4
+    },
+    "itemsCat": {
+      "Pistol": "Súng"
+    },
+    "stockDeducted": false,
+    "status": "Đã gửi",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-20T18:53:10.944Z"
+  },
+  {
+    "code": "U56",
+    "requesterTag": "n.wzk27",
+    "itemsQty": {
+      "Đạn": 150
+    },
+    "itemsCat": {
+      "Đạn": "Đạn"
+    },
+    "stockDeducted": false,
+    "status": "Đã gửi",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-21T05:11:35.428Z"
+  },
+  {
+    "code": "V65",
+    "requesterTag": "n.wzk27",
+    "itemsQty": {
+      "Đạn": 1
+    },
+    "itemsCat": {
+      "Đạn": "Đạn"
+    },
+    "stockDeducted": false,
+    "status": "Đã gửi",
+    "userId": "1027073100195573831",
+    "createdAt": "2025-10-21T11:04:45.015Z"
+  },
+  {
+    "code": "0JA11U",
+    "userId": "1027073100195573831",
+    "requesterTag": "n.wzk27#0",
+    "status": "Đã gửi",
+    "itemsQty": {
+      "Katana": 5
+    },
+    "createdAt": "2025-10-21T12:21:30.452Z",
+    "highRank": true
+  }
+]
